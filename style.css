@@ -1,0 +1,107 @@
+.z {
+	display: flex;
+	flex-direction: column;
+}
+.ze {
+	display: flex;
+	flex-direction: column;
+}
+.box {
+	padding: 0px 50px;
+}
+.boite {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	width: 100%;
+	justify-content: space-between;
+}
+header {
+	display: flex;
+	flex-direction: column;
+}
+.a {
+	display: flex;
+	flex-direction: row;
+	gap: 30px;
+}
+.bar {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+.barr {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 40px;
+	width: 50%;
+}
+.az {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	width: 50%;
+}
+button {
+	background-color: #4762ff;
+	padding: 0px 10px;
+	border: none;
+	color: #ffffff;
+	border-radius: 5px;
+}
+.grid {
+	display: flex;
+	flex-direction: row;
+}
+img {
+	width: min-content;
+}
+.camion {
+	width: 60%;
+}
+p {
+	margin: 0;
+}
+.butt {
+	padding: 10px;
+}
+.aze {
+	margin: auto;
+	width: 50%;
+	text-align: center;
+}
+.boxx {
+	padding: 50px;
+	background-color: black;
+}
+.bet {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+}
+section {
+	display: flex;
+	flex-direction: column;
+}
+.brt {
+	display: flex;
+
+	color: #ffffff;
+}
+span {
+	display: flex;
+	align-items: center;
+}
+body {
+	margin: 0;
+}
+
+p,
+h1,
+h3,
+td,
+p,
+span {
+	font-family: "Inter";
+}
